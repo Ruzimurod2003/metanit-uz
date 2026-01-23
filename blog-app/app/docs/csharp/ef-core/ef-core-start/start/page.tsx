@@ -1,7 +1,3 @@
-import DocLayout from '@/components/docs/DocLayout';
-import CodeBlock from '@/components/docs/CodeBlock';
-import DocImage from '@/components/docs/DocImage';
-
 export default function EfCoreStartPage() {
   const installCode = `dotnet add package Microsoft.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
@@ -141,7 +137,12 @@ public class UserService
 }`;
 
   return (
-    <DocLayout title="Начало работы с Entity Framework Core" lastUpdate="20.04.2025">
+    <div className="doc-container">
+      <div className="doc-header">
+        <h1>Начало работы с Entity Framework Core</h1>
+        <p className="doc-last-update">Последнее обновление: 20.04.2025</p>
+      </div>
+
       <p>
         <strong>Entity Framework Core (EF Core)</strong> - это современная объектно-реляционная 
         система отображения (ORM) для .NET. Она позволяет разработчикам работать с базами 
@@ -153,50 +154,47 @@ public class UserService
       <p>
         Для начала работы необходимо установить необходимые NuGet пакеты:
       </p>
-      <CodeBlock code={installCode} language="bash" />
+      <pre><code className="language-bash">{installCode}</code></pre>
 
       <h2>Создание модели</h2>
       <p>
         Модель - это класс C#, который представляет таблицу в базе данных:
       </p>
-      <CodeBlock code={modelCode} />
+      <pre><code className="language-csharp">{modelCode}</code></pre>
 
       <h2>Создание DbContext</h2>
       <p>
         <code>DbContext</code> - это центральный класс для работы с базой данных. 
         Он управляет подключением к БД и позволяет выполнять запросы:
       </p>
-      <CodeBlock code={dbContextCode} />
+      <pre><code className="language-csharp">{dbContextCode}</code></pre>
 
       <h2>Настройка подключения</h2>
       <p>
         В <code>Program.cs</code> необходимо зарегистрировать DbContext:
       </p>
-      <CodeBlock code={configureCode} />
+      <pre><code className="language-csharp">{configureCode}</code></pre>
 
       <p>
         В <code>appsettings.json</code> добавьте строку подключения:
       </p>
-      <CodeBlock 
-        code={`{
+      <pre><code className="language-json">{`{
   "ConnectionStrings": {
-    "DefaultConnection": "Server=(localdb)\\\\mssqllocaldb;Database=MyAppDb;Trusted_Connection=True;"
+    "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=MyAppDb;Trusted_Connection=True;"
   }
-}`} 
-        language="json" 
-      />
+}`}</code></pre>
 
       <h2>Миграции</h2>
       <p>
         Миграции позволяют создавать и обновлять схему базы данных:
       </p>
-      <CodeBlock code={migrationCode} language="bash" />
+      <pre><code className="language-bash">{migrationCode}</code></pre>
 
       <h2>CRUD операции</h2>
       <p>
         Пример сервиса для выполнения основных операций с данными:
       </p>
-      <CodeBlock code={crudCode} />
+      <pre><code className="language-csharp">{crudCode}</code></pre>
 
       <h2>Основные возможности EF Core</h2>
       <ul>
@@ -219,6 +217,6 @@ public class UserService
         <li>Работа с транзакциями</li>
         <li>Использование хранимых процедур</li>
       </ul>
-    </DocLayout>
+    </div>
   );
 }

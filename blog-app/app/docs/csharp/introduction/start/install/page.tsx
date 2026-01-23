@@ -1,9 +1,11 @@
-import DocLayout from '@/components/docs/DocLayout';
-import CodeBlock from '@/components/docs/CodeBlock';
-
 export default function InstallPage() {
   return (
-    <DocLayout title="Установка .NET SDK" lastUpdate="20.04.2025">
+    <div className="doc-container">
+      <div className="doc-header">
+        <h1>Установка .NET SDK</h1>
+        <p className="doc-last-update">Последнее обновление: 20.04.2025</p>
+      </div>
+
       <p>
         Для разработки на C# необходимо установить .NET SDK (Software Development Kit). 
         SDK включает в себя все необходимые инструменты для создания, компиляции и 
@@ -26,7 +28,7 @@ export default function InstallPage() {
       <p>
         После установки откройте командную строку или терминал и выполните команду:
       </p>
-      <CodeBlock code="dotnet --version" language="bash" />
+      <pre><code className="language-bash">dotnet --version</code></pre>
 
       <p>
         Если установка прошла успешно, вы увидите номер версии установленного SDK.
@@ -36,12 +38,9 @@ export default function InstallPage() {
       <p>
         Для создания нового консольного приложения выполните:
       </p>
-      <CodeBlock 
-        code={`dotnet new console -n MyFirstApp
+      <pre><code className="language-bash">{`dotnet new console -n MyFirstApp
 cd MyFirstApp
-dotnet run`} 
-        language="bash" 
-      />
+dotnet run`}</code></pre>
 
       <h2>Выбор IDE</h2>
       <p>
@@ -52,6 +51,6 @@ dotnet run`}
         <li><strong>Visual Studio Code</strong> - легковесный редактор с расширениями</li>
         <li><strong>JetBrains Rider</strong> - кроссплатформенная IDE</li>
       </ul>
-    </DocLayout>
+    </div>
   );
 }

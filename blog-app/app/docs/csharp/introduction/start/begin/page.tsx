@@ -1,6 +1,3 @@
-import DocLayout from '@/components/docs/DocLayout';
-import CodeBlock from '@/components/docs/CodeBlock';
-
 export default function BeginPage() {
   const code = `using System;
 
@@ -13,7 +10,12 @@ class Program
 }`;
 
   return (
-    <DocLayout title="Начало работы с C#" lastUpdate="20.04.2025">
+    <div className="doc-container">
+      <div className="doc-header">
+        <h1>Начало работы с C#</h1>
+        <p className="doc-last-update">Последнее обновление: 20.04.2025</p>
+      </div>
+
       <p>
         C# - это современный, объектно-ориентированный язык программирования, 
         разработанный Microsoft как часть платформы .NET.
@@ -25,7 +27,7 @@ class Program
         &quot;Hello, World!&quot;, которая выводит приветствие на экран.
       </p>
 
-      <CodeBlock code={code} language="csharp" />
+      <pre><code className="language-csharp">{code}</code></pre>
 
       <h3>Объяснение кода</h3>
       <ul>
@@ -47,12 +49,12 @@ class Program
       <p>
         Для компиляции программы используйте команду:
       </p>
-      <CodeBlock code="dotnet build" language="bash" />
+      <pre><code className="language-bash">dotnet build</code></pre>
       
       <p>
         Для запуска программы:
       </p>
-      <CodeBlock code="dotnet run" language="bash" />
-    </DocLayout>
+      <pre><code className="language-bash">dotnet run</code></pre>
+    </div>
   );
 }

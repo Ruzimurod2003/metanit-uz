@@ -1,7 +1,3 @@
-import DocLayout from '@/components/docs/DocLayout';
-import CodeBlock from '@/components/docs/CodeBlock';
-import DocImage from '@/components/docs/DocImage';
-
 export default function GtkFixedContainerPage() {
   const basicCode = `using Gtk;
 
@@ -107,7 +103,12 @@ app.RunWithSynchronizationContext(null);`;
 fix.Move(button1, 70, 70);`;
 
   return (
-    <DocLayout title="Контейнер Fixed" lastUpdate="20.04.2025">
+    <div className="doc-container">
+      <div className="doc-header">
+        <h1>Контейнер Fixed</h1>
+        <p className="doc-last-update">Последнее обновление: 20.04.2025</p>
+      </div>
+
       <p>
         Контейнер <strong>Fixed</strong> в GTK представляет контейнер для размещения виджетов 
         с абсолютным позиционированием. В отличие от других контейнеров, таких как{' '}
@@ -142,7 +143,7 @@ fix.Move(button1, 70, 70);`;
         Для создания контейнера <code>Fixed</code> применяется статический метод{' '}
         <code>Fixed.New()</code>, который не принимает параметров:
       </p>
-      <CodeBlock code="Fixed fix = Fixed.New();" />
+      <pre><code className="language-csharp">Fixed fix = Fixed.New();</code></pre>
 
       <p>Основные методы класса <code>Fixed</code>:</p>
       <ul>
@@ -175,18 +176,18 @@ fix.Move(button1, 70, 70);`;
         Таким образом, для добавления виджетов используется метод <code>Put()</code>, 
         который принимает сам виджет и координаты X, Y:
       </p>
-      <CodeBlock code={basicCode} />
+      <pre><code className="language-csharp">{basicCode}</code></pre>
 
-      <DocImage src="/pics/2.13.png" alt="контейнер Fixed в GTK на языке программирования C#" />
+      <img src="/pics/2.13.png" alt="контейнер Fixed в GTK на языке программирования C#" />
 
       <p>
         При абсолютном позиционировании мы можем применять у виджетов метод{' '}
         <code>SetSizeRequest(width, height)</code> для установки абсолютных значений 
         ширины и высоты:
       </p>
-      <CodeBlock code={sizeRequestCode} />
+      <pre><code className="language-csharp">{sizeRequestCode}</code></pre>
 
-      <DocImage src="/pics/2.14.png" alt="абсолютные размеры в контейнере Fixed в GTK на языке программирования C#" />
+      <img src="/pics/2.14.png" alt="абсолютные размеры в контейнере Fixed в GTK на языке программирования C#" />
 
       <p>
         Вместо использования метода <code>SetSizeRequest()</code> у виджетов также можно 
@@ -195,13 +196,13 @@ fix.Move(button1, 70, 70);`;
       </p>
 
       <p>Пример определения аналогичного контейнера в XML:</p>
-      <CodeBlock code={xmlCode} language="xml" />
+      <pre><code className="language-xml">{xmlCode}</code></pre>
 
       <h3>Перемещение виджетов</h3>
       <p>
         С помощью метода <code>Move()</code> можно перемещать уже добавленные виджеты:
       </p>
-      <CodeBlock code={moveCode} />
-    </DocLayout>
+      <pre><code className="language-csharp">{moveCode}</code></pre>
+    </div>
   );
 }
