@@ -49,9 +49,9 @@ export default function UniversityLayout({
           </ul>
         </nav>
       </aside>
-      <main style={{ flex: 1, minWidth: 0 }}>
+      <div style={{ flex: 1, minWidth: 0 }}>
         {children}
-      </main>
+      </div>
     </div>
   );
 }
