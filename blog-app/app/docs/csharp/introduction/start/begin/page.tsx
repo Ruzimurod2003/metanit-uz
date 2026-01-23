@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Начало работы с C# - Metanit',
+  description: 'Изучите основы программирования на C#. Первая программа Hello World, компиляция и запуск C# приложений. Подробное объяснение кода для начинающих.',
+};
+
 export default function BeginPage() {
   const code = `using System;
 

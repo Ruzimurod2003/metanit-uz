@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Контейнер Fixed в GTK - Metanit',
+  description: 'Руководство по контейнеру Fixed в GTK для C#. Абсолютное позиционирование виджетов, методы Put и Move, установка размеров и работа с координатами.',
+};
+
 export default function GtkFixedContainerPage() {
   const basicCode = `using Gtk;
 

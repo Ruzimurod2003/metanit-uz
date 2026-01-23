@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Арифметические функции в C# - Metanit',
+  description: 'Полное руководство по арифметическим операторам в C#: сложение, вычитание, умножение, деление. Класс Math, инкремент, декремент и составные операторы.',
+};
+
 export default function ArifmetikFunctionsPage() {
   const additionCode = `int a = 10;
 int b = 5;

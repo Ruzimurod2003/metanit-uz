@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Установка .NET SDK - Metanit',
+  description: 'Пошаговая инструкция по установке .NET SDK для разработки на C#. Проверка установки, создание нового проекта и выбор IDE для разработки.',
+};
+
 export default function InstallPage() {
   return (
     <div className="doc-container">

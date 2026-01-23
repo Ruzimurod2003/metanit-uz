@@ -1,4 +1,10 @@
 import Link from 'next/link';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Документация - Metanit',
+  description: 'Полная документация по C#, Entity Framework Core и GTK. Учебные материалы, руководства и примеры кода для разработчиков.',
+};
 
 export default function DocsPage() {
   return (

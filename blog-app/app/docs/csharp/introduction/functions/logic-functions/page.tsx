@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Логические функции и операторы в C# - Metanit',
+  description: 'Изучите логические операции в C#: операторы сравнения, логические операторы, условные конструкции if-else, switch, тернарный оператор и короткое замыкание.',
+};
+
 export default function LogicFunctionsPage() {
   const comparisonCode = `int a = 10;
 int b = 5;

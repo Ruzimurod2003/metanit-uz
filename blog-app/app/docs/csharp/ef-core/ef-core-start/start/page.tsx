@@ -1,3 +1,10 @@
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Начало работы с Entity Framework Core - Metanit',
+  description: 'Полное руководство по началу работы с EF Core: установка, создание моделей, DbContext, миграции и CRUD операции. ORM для .NET разработчиков.',
+};
+
 export default function EfCoreStartPage() {
   const installCode = `dotnet add package Microsoft.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
